@@ -1,0 +1,18 @@
+import Image from "next/image";
+import Link from "next/link";
+
+const Logo = () => {
+  return (
+    <Link href="/" className="flex items-center gap-2">
+      <Image
+        src="/assets/logo.png"
+        alt="Hero Kidzz Logo"
+        width={70}
+        height={80}
+      />
+      <h2 className="text-xl font-bold">Hero <span className="text-primary">Kidzz</span></h2>
+    </Link>
+  );
+};
+
+export default Logo;
